@@ -8,7 +8,7 @@ export function ExperienceEntry({ entry }: ExperienceEntryProps) {
   return (
     <article className="border-t border-border py-5">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-8">
-        <div>
+        <div className="min-w-0">
           <p className="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-accent">{entry.kind}</p>
           <h3 className="font-editorial mt-2 text-[25px] font-semibold leading-tight text-text-strong">{entry.role}</h3>
           <p className="mt-1 text-sm font-semibold text-accent-hover">{entry.organization}</p>

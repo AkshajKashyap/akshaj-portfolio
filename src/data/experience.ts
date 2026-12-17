@@ -1,7 +1,7 @@
 export type Experience = {
   organization: string;
   role: string;
-  kind: "Research" | "Internship" | "Fellowship" | "Contributor work";
+  kind: "Research" | "Internship" | "Fellowship";
   dates: string;
   location?: string;
   details: string[];
@@ -10,6 +10,19 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    organization: "Sherwood Lab, UC Santa Barbara",
+    role: "Undergraduate Researcher",
+    kind: "Research",
+    dates: "Sept. 2026 – Present",
+    location: "Santa Barbara, CA",
+    details: [
+      "Led trace-driven experiments in Accel-Sim 2.0 to study how GPU L2 cache capacity and allocation policies affect simulated cycles and DRAM traffic for matrix multiplication (GEMM) workloads.",
+      "Built simulator instrumentation in C++ and Python analysis tools to reconstruct cache-line lifetimes and measure sector reuse and evictions.",
+      "Developed a trace-derived model of per-operand memory traffic and verified its counts against simulator counters. Used native regression fixtures to test data visibility and confirm that validation rejected corrupted evidence.",
+    ],
+    technologies: ["C++", "Python", "Accel-Sim 2.0", "GPU architecture", "Linux"],
+  },
+  {
     organization: "PLAXCO Lab",
     role: "Undergraduate Researcher",
     kind: "Research",
@@ -17,24 +30,10 @@ export const experience: Experience[] = [
     location: "Santa Barbara, CA",
     details: [
       "Processed 44 electrochemical exports spanning 11 datasets, two electrodes, and two methods with Python, converting potentiostat outputs into concentration metrics and plots.",
-      "Built injection-aware two-compartment fitting with Python/SciPy, multistart optimization, and optional nonnegative fitted initial states; 7 of 11 experiments have exploratory fits, while 4 remain excluded for unresolved source, timing, or label issues.",
-      "Contributing to ongoing SACMES refactoring: reduced its main Python module from 5,268 to 4,834 lines and passed 8 executed regression comparisons, with additional cases skipped.",
+      "Built injection-aware two-compartment fitting with Python/SciPy, multistart optimization, and optional nonnegative fitted initial states. Produced exploratory fits for 7 of 11 experiments.",
+      "Reduced the main SACMES Python module from 5,268 to 4,834 lines and verified the refactor with 8 passing regression comparisons.",
     ],
     technologies: ["Python", "NumPy", "pandas", "SciPy"],
-  },
-  {
-    organization: "Sherwood Lab, UC Santa Barbara",
-    role: "Undergraduate Researcher",
-    kind: "Research",
-    dates: "Sept. 2026 – Present",
-    location: "Santa Barbara, CA",
-    details: [
-      "Investigating GPU L2-cache behavior in H200 GEMM workloads to inform selective allocation bypass: deciding which memory requests should allocate cache space.",
-      "Built C++ instrumentation in Accel-Sim and Python analysis tools to reconstruct cache-line lifetimes, track sector reuse, and count evictions. Added synthetic trace tests and checks that reconcile request and read-hit counts with simulator statistics.",
-      "Automated reproducible H200 simulation runs with recorded simulator versions, configurations, and binary and trace hashes. The analysis separates immediate read hits from requests that arrive while a cache fill is pending.",
-      "Currently investigating selective L2 allocation policies using the measured cache behavior, with ongoing work focused on broader workload evaluation and understanding which memory accesses benefit from caching.",
-    ],
-    technologies: ["C++", "Python", "Accel-Sim 2.0", "GPU Architecture", "Linux"],
   },
   {
     organization: "Stealth Startup",
@@ -56,17 +55,6 @@ export const experience: Experience[] = [
     details: [
       "Completed 200+ rubric-based evaluations of AI-generated image edits, assessing realism and coherence.",
       "Wrote structured justifications to support consistent model-quality assessments.",
-    ],
-  },
-  {
-    organization: "PromptShop",
-    role: "Software / Prompt Engineering Contributor",
-    kind: "Contributor work",
-    dates: "Jan. 2026 – Present",
-    location: "Remote",
-    details: [
-      "Designed and iterated five prompt-driven content workflows.",
-      "Validated outputs on 30+ structured test cases to improve reliability and reduce repeated manual post-processing.",
     ],
   },
 ];

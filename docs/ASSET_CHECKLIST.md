@@ -4,7 +4,7 @@ The portfolio ships the verified résumé plus one purposeful rendered project v
 
 | Asset | Required before launch | Expected location / format | Status |
 | --- | --- | --- | --- |
-| Resume PDF | Yes | `public/documents/resume.pdf`; accessible, text-selectable PDF | Present: copied unchanged from verified `~/Career/resume/current.pdf` |
+| Resume PDF | Yes | `public/documents/swe.pdf` and compatibility copy `public/documents/resume.pdf` | Both are byte-identical to the canonical `swe.pdf` from the résumé repository |
 | GitHub profile URL | Yes | Verified `https://github.com/...` destination | Present: verified in resume source and repository remotes |
 | LinkedIn URL | Recommended | Verified `https://www.linkedin.com/in/...` destination | Present: verified in resume source |
 | Contact email | Yes | Public address or deliberately chosen contact alias | Present: verified in resume source |

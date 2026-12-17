@@ -6,7 +6,8 @@
 | --- | --- | --- |
 | `/` | Fast recruiter scan | Hero, selected projects, concise experience/about/skills, contact |
 | `/projects` | Full project inventory and browsing | All publishable featured and additional projects with deeper card detail |
-| `/documents/resume.pdf` | Resume open target | Verified PDF at `public/documents/resume.pdf` |
+| `/documents/swe.pdf` | Primary résumé | Canonical SWE PDF |
+| `/documents/resume.pdf` | Compatibility URL | Byte-identical copy of the SWE PDF |
 
 ## Homepage: exact section order
 

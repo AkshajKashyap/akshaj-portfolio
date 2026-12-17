@@ -30,7 +30,7 @@ export default function Home() {
               B.S. Computer Science, University of California, Santa Barbara · Expected June 2028.
             </p>
             <p className="mt-3 max-w-xl text-lg leading-8 text-text">
-              I build backend systems, GPU software, and scientific computing tools. The projects emphasize evaluation, performance, and failure behavior, not just whether a system works on the happy path.
+              I build backend systems and GPU software and research GPU memory architecture. My work includes CUDA inference, crash recovery, and trace-driven performance experiments.
             </p>
             <p className="mt-5 font-mono text-[10px] font-medium leading-5 tracking-[0.08em] text-text-muted">
               Backend systems · Infrastructure · GPU computing · Research engineering
@@ -103,7 +103,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Experience"
             title="Research and technical work"
-            description="Selected work across systems research, research data analysis, applied computer vision, AI evaluation, and reliable software workflows."
+            description="GPU architecture research, scientific software, applied computer vision, and AI evaluation."
           />
         </div>
         <div className="mt-7 grid gap-x-10 md:grid-cols-2">
@@ -117,10 +117,10 @@ export default function Home() {
             <SectionHeading eyebrow="About" title="Clear systems, clearly explained." />
             <div className="mt-6 max-w-2xl space-y-5 text-base leading-8 text-text">
               <p>
-                Akshaj Kashyap is pursuing a B.S. Computer Science at the University of California, Santa Barbara, with expected graduation in June 2028. His work spans software engineering, backend systems, GPU computing, and scientific software, with a focus on how experiments are designed, how models and systems execute, how performance is measured, and what happens when assumptions fail.
+                Akshaj Kashyap is pursuing a B.S. Computer Science at the University of California, Santa Barbara, with expected graduation in June 2028 and a cumulative GPA of 3.80/4.00.
               </p>
               <p>
-                In the PLAXCO Lab, Akshaj develops Python/SciPy compartment-fitting workflows for biosensor data and contributes to ongoing SACMES refactoring. He also researches GPU memory architecture in Professor Tim Sherwood&apos;s lab, building C++ instrumentation and Python analysis tools for Accel-Sim to study cache-line lifetimes, sector reuse, and evictions in GPU L2 caches. This work supports an ongoing investigation of selective cache allocation for H200 GEMM workloads. Before much of his technical work, he served as editor-in-chief of his high-school newspaper. That experience still shapes his approach: organize complex information, distinguish evidence from assertion, and explain technical decisions clearly.
+                In Professor Tim Sherwood&apos;s lab, Akshaj studies how GPU caches serve AI workloads, using simulation to measure performance trade-offs and diagnostics to check memory behavior. In the PLAXCO Lab, he develops Python/SciPy models for biosensor data and contributes to ongoing SACMES refactoring.
               </p>
             </div>
           </div>
@@ -150,7 +150,7 @@ export default function Home() {
               Continue the conversation.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-text">
-              Seeking Summer 2027 software engineering internships, academic-year or part-time engineering work, and off-cycle opportunities, including research engineering. Reach out by email or connect through LinkedIn and GitHub.
+              Seeking Summer 2027 internships in software engineering, systems, GPU software, ML infrastructure, and research engineering. Also open to academic-year, part-time, and off-cycle engineering opportunities. Reach out by email or connect through LinkedIn and GitHub.
             </p>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-3 text-sm lg:col-span-4 lg:justify-end">

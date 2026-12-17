@@ -28,7 +28,8 @@ npm run start
 
 - `/` — portfolio homepage
 - `/projects` — full project inventory
-- `/documents/resume.pdf` — verified resume PDF
+- `/documents/swe.pdf` — canonical SWE résumé
+- `/documents/resume.pdf` — compatibility URL for the same PDF
 
 ## Content updates
 
@@ -36,6 +37,6 @@ npm run start
 - Experience: `src/data/experience.ts`
 - Skills: `src/data/skills.ts`
 - Personal links and resume path: `src/data/profile.ts`
-- Resume asset: `public/documents/resume.pdf`
+- Résumé assets: copy the canonical `swe.pdf` from the résumé repository to both `public/documents/swe.pdf` and `public/documents/resume.pdf`
 
 Keep public claims tied to the source inventory and verification documents in `docs/`. Vercel is the recommended deployment target because the site is a static Next.js application.
