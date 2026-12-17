@@ -2,7 +2,7 @@
 
 ## Positioning
 
-Akshaj Kashyap is a second-year Computer Science undergraduate at UC Santa Barbara presenting as an AI/ML-oriented software engineer with depth across rigorous modeling, inference, performance, and reliable software and execution systems. His current Sherwood Lab research focuses on GPU memory hierarchies and interconnects for AI workloads. He is available for Summer 2027 software engineering and machine-learning internships and remains interested in research opportunities. The site makes his work inspectable through clear problem statements, implementation choices, measured evidence, and direct source links.
+Akshaj Kashyap is pursuing a B.S. in Computer Science at UC Santa Barbara, expected June 2028. He builds backend systems and CUDA software and researches GPU memory architecture in the Sherwood Lab. He is seeking Summer 2027 internships in software engineering, systems, GPU software, ML infrastructure, and research engineering. The site links project claims to implementation details and measured evidence.
 
 ## Audiences and their goals
 
@@ -17,14 +17,14 @@ Akshaj Kashyap is a second-year Computer Science undergraduate at UC Santa Barba
 ## Website goals
 
 - Establish technical credibility in a first scan and enable deeper verification.
-- Make Akshaj's current academic stage and Summer 2027 availability clear without weakening the project-led presentation.
+- Make Akshaj's expected graduation date and Summer 2027 availability clear without weakening the project-led presentation.
 - Route visitors to featured project evidence, the full project inventory, resume, and contact details.
 - Represent the breadth of software engineering and ML work without claiming depth that is not documented.
 - Work cleanly on mobile and remain maintainable as project data is added.
 
 ## Ten-second message
 
-“Akshaj Kashyap builds machine-learning and software systems that connect rigorous experiments with efficient inference and reliable execution.”
+“Akshaj Kashyap builds backend systems and CUDA software and researches GPU memory architecture.”
 
 ## Lasting impression
 
@@ -32,12 +32,12 @@ The visitor should remember a technically grounded candidate whose strongest pro
 
 ## Emphasize
 
-- Four verified featured projects in a deliberate hierarchy: CUDA Transformer Runtime, Causal Uplift Experimentation, Molecular Property Prediction with GNNs, and BlockScope.
-- Four complementary homepage-additional projects: C++ Matching Engine, Gridiron Spatial Intelligence, Plant Disease Classification, and LLM Posttraining Ops.
+- CUDA Transformer Runtime and C++ Matching Engine lead the featured work. Molecular Property Prediction with GNNs, BlockScope, and MatchStream round out the section.
+- Additional projects show causal inference, sports tracking research, computer vision, and LLM infrastructure.
 - Problem → build → technical decision → evidence/result on every strong project.
 - Direct GitHub, demo, documentation, resume, and contact paths where available.
 - Clear role-relevant breadth across ML, data, research, and software engineering.
-- Current Sherwood Lab affiliation and Active GPU Memory and Interconnect scope, without implying completed GPU experiments, implementations, results, publications, or simulator proficiency.
+- Sherwood Lab experiments on GPU L2 cache behavior, simulator instrumentation, and validation.
 - Honest scope labels: prototype, coursework, independent project, research work, or deployed product (only after verification).
 
 ## Intentionally omit

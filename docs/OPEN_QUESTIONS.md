@@ -50,7 +50,7 @@ Only verified information or a decision from Akshaj belongs below. Recommendatio
 
 | Classification | Question | Recommendation / decision already made |
 | --- | --- | --- |
-| Blocking before deployment | Provide the approved, public-safe resume PDF for `public/documents/resume.pdf`. | Recommendation: the `Resume (PDF)` link opens this file in a new tab; it must not render before the file exists. |
+| Resolved | Canonical SWE résumé provided | The résumé link opens `/documents/swe.pdf` in a new tab. `/documents/resume.pdf` serves the same PDF for older links. |
 
 ## Visual assets
 
