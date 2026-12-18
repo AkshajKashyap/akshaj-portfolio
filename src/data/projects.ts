@@ -4,7 +4,7 @@ export const projects: Project[] = [
   {
     slug: "cuda-transformer-runtime",
     title: "CUDA Transformer Runtime",
-    summary: "A correctness-first C++/CUDA transformer runtime that loads a llama2.c-compatible FP32 checkpoint and runs the complete path from BPE tokenization through KV-cached greedy generation. Custom kernels are checked against independent CPU references and measured with real GPU benchmarks.",
+    summary: "A C++/CUDA large language model (LLM) inference runtime for LLaMA-style architectures that loads a llama2.c-compatible FP32 checkpoint and runs the complete path from BPE tokenization through KV-cached greedy generation. Custom kernels are checked against independent CPU references and measured with real GPU benchmarks.",
     category: "ML Systems · GPU Inference",
     technologies: ["C++20", "CUDA", "cuBLAS", "CMake", "Nsight Systems"],
     homepagePlacement: "lead",
