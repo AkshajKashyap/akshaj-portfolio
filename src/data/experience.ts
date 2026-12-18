@@ -16,7 +16,7 @@ export const experience: Experience[] = [
     dates: "Sept. 2026 – Present",
     location: "Santa Barbara, CA",
     details: [
-      "Led trace-driven experiments in Accel-Sim 2.0 to study how GPU L2 cache capacity and allocation policies affect simulated cycles and DRAM traffic for matrix multiplication (GEMM) workloads.",
+      "Led trace-driven experiments in Accel-Sim 2.0 to study how GPU L2 cache capacity and allocation policies affect simulated cycles and DRAM traffic for matrix multiplication (GEMM) workloads used in artificial intelligence (AI) and machine learning (ML).",
       "Built simulator instrumentation in C++ and Python analysis tools to reconstruct cache-line lifetimes and measure sector reuse and evictions.",
       "Developed a trace-derived model of per-operand memory traffic and verified its counts against simulator counters. Used native regression fixtures to test data visibility and confirm that validation rejected corrupted evidence.",
     ],
