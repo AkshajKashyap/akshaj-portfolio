@@ -36,6 +36,7 @@ export interface Project {
   demoUrl?: string;
   documentationUrl?: string;
   documentationLabel?: string;
+  relatedLink?: { href: string; label: string };
   result?: string;
   visual?: ProjectVisual;
   portfolioVisible?: boolean;

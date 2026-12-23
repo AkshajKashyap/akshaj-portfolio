@@ -80,8 +80,6 @@ export default function Home() {
               key={project.slug}
               project={project}
               prominence="standard"
-              layout={project.slug === "matchstream" ? "split" : "stacked"}
-              className={project.slug === "matchstream" ? "md:col-span-2" : ""}
             />
           ))}
         </div>

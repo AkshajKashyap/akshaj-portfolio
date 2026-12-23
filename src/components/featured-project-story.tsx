@@ -93,6 +93,11 @@ export function FeaturedProjectStory({ project, prominence = "standard", layout 
               {project.documentationLabel ?? "Documentation"}
             </ExternalLink>
           ) : null}
+          {project.relatedLink ? (
+            <ExternalLink href={project.relatedLink.href} variant="secondary" className="no-underline">
+              {project.relatedLink.label}
+            </ExternalLink>
+          ) : null}
         </div>
       </div>
     </article>

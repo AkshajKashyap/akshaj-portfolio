@@ -60,8 +60,6 @@ export default function ProjectsPage() {
               key={project.slug}
               project={project}
               prominence={index === 0 ? "major" : "standard"}
-              layout={project.slug === "matchstream" ? "split-wide" : "stacked"}
-              className={project.slug === "matchstream" ? "xl:col-span-3" : ""}
             />
           ))}
         </div>
